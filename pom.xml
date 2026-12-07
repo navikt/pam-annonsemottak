@@ -20,7 +20,7 @@
         <flexmark.version>0.50.50</flexmark.version>
         <wiremock.version>3.13.2</wiremock.version>
         <guava.version>33.8.0-jre</guava.version>
-        <shedlock.version>7.11.0</shedlock.version>
+        <shedlock.version>7.12.0</shedlock.version>
         <logstash-logback-encoder.version>9.0</logstash-logback-encoder.version>
         <okhttp.version>5.5.1</okhttp.version>
         <owasp.version>20261110.1</owasp.version>
